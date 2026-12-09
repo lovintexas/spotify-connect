@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nodeDefs>
+  <nodeDef id="spotifyctrl" nls="spotifyctrl">
+    <sts>
+      <st id="ST" editor="bool" />
+      <st id="GV1" editor="playback" />
+      <st id="GV2" editor="volume" />
+      <st id="GV3" editor="bool" />
+      <st id="GV4" editor="bool" />
+      <st id="GV5" editor="repeat" />
+      <st id="GV6" editor="seconds" />
+      <st id="GV7" editor="seconds" />
+    </sts>
+    <cmds>
+      <accepts>
+        <cmd id="PLAY" />
+        <cmd id="PAUSE" />
+        <cmd id="NEXT" />
+        <cmd id="PREV" />
+        <cmd id="ACTIVATE" />
+        <cmd id="DEACTIVATE" />
+        <cmd id="VOLUME"><p id="value" editor="volume" /></cmd>
+        <cmd id="SEEK"><p id="value" editor="seconds" /></cmd>
+        <cmd id="SHUFFLE"><p id="value" editor="bool" /></cmd>
+        <cmd id="REPEAT"><p id="value" editor="repeat" /></cmd>
+        <cmd id="QUERY" />
+      </accepts>
+    </cmds>
+  </nodeDef>
+</nodeDefs>

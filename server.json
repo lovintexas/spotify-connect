@@ -1,0 +1,9 @@
+{
+  "name": "Spotify Connect",
+  "type": "python3",
+  "executable": "spotify_connect.py",
+  "description": "Control a locally running Soloist Spotify Connect player from IoX",
+  "notice": "Requires Soloist listening on 127.0.0.1:8771. Soloist and PulseAudio must be managed separately.",
+  "shortPoll": 5,
+  "longPoll": 300
+}

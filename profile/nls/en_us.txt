@@ -1,0 +1,25 @@
+ND-spotifyctrl-NAME = Spotify Connect
+ND-spotifyctrl-ICON = GenericCtl
+ST-spotifyctrl-ST-NAME = Soloist Connected
+ST-spotifyctrl-GV1-NAME = Playback State
+ST-spotifyctrl-GV2-NAME = Volume
+ST-spotifyctrl-GV3-NAME = Active Device
+ST-spotifyctrl-GV4-NAME = Shuffle
+ST-spotifyctrl-GV5-NAME = Repeat Mode
+ST-spotifyctrl-GV6-NAME = Position (seconds)
+ST-spotifyctrl-GV7-NAME = Duration (seconds)
+CMD-spotifyctrl-PLAY-NAME = Play
+CMD-spotifyctrl-PAUSE-NAME = Pause
+CMD-spotifyctrl-NEXT-NAME = Next Track
+CMD-spotifyctrl-PREV-NAME = Previous Track
+CMD-spotifyctrl-ACTIVATE-NAME = Activate Device
+CMD-spotifyctrl-DEACTIVATE-NAME = Deactivate Device
+CMD-spotifyctrl-VOLUME-NAME = Set Volume
+CMD-spotifyctrl-SEEK-NAME = Seek to Position
+CMD-spotifyctrl-SHUFFLE-NAME = Set Shuffle
+CMD-spotifyctrl-REPEAT-NAME = Set Repeat
+CMD-spotifyctrl-QUERY-NAME = Query
+CP-spotifyctrl-VOLUME-value-NAME = Volume (%)
+CP-spotifyctrl-SEEK-value-NAME = Position (seconds)
+CP-spotifyctrl-SHUFFLE-value-NAME = Shuffle (0=off, 1=on)
+CP-spotifyctrl-REPEAT-value-NAME = Repeat (0=off, 1=context, 2=track)
